@@ -98,7 +98,7 @@ Much of the functionality in the scaffold is intended to be optional depending o
 
 1. [10up Toolkit](https://github.com/10up/10up-toolkit) must be used for asset bundling. Over the years we've found differences in how assets are built across projects to be very confusing for engineers. As such, we are standardizing on 10up Toolkit (which you can extend as needed). 10up Toolkit contains in depth docs on how it works.
 2. Functionality should be built into the 10up must-use functionality as much as possible. Presentation should be kept in the theme. Separating these two makes long term development, maintenance, and extensibility much easier.
-3. Blocks should be built into the theme and follow the [example block](https://github.com/10up/wp-scaffold/tree/trunk/themes/10up-theme/includes/blocks/example-block) provided.
+3. Blocks should be built into the theme. See [Creating Custom Blocks](docs/development-guides/creating-custom-blocks.md) for how to scaffold a new block.
 4. When creating new themes or plugins make sure to follow the `scripts` convention:
 
 ```json
